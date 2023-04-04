@@ -89,3 +89,5 @@ Domain sağlayıcısında:
 - **Metinler / sözler / hikaye:** `index.html` içinden doğrudan düzenleyin (placeholder metinler kullanıcı tarafından güncellenmek üzere konuldu).
 - **Etkinlik tarihi / mekan / harita:** Tek noktadan değiştirin → `js/main.js` içindeki `EVENT` nesnesi (takvim ve geri sayım buradan beslenir). Geri sayım hedefi ayrıca `index.html`'de `#countdown` öğesinin `data-target` değerindedir.
 - **Renkler / tema:** `css/styles.css` en üstteki `:root` değişkenleri (`--gold`, `--rose`, `--wine` vb.).
+
+<!-- Updated: 2023-04-04 09:45:00 -->
