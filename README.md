@@ -91,3 +91,5 @@ Domain sağlayıcısında:
 - **Renkler / tema:** `css/styles.css` en üstteki `:root` değişkenleri (`--gold`, `--rose`, `--wine` vb.).
 
 <!-- Updated: 2023-04-04 09:45:00 -->
+
+<!-- Updated: 2023-05-16 15:30:00 -->
